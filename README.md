@@ -53,6 +53,9 @@ Before starting, complete the following checklist:
 
 ### 3.2 Storage/Lysis Buffer (2× Concentrated)
 
+> [!IMPORTANT]
+> **The custom storage/lysis buffer is a relatively inexpensive alternative to commercial kit lysis buffers, however, kit lysis buffers (e.g., Qiagen ATL Buffer or similar) can be used instead to fully submerge cotton membranes (although this will cause the per-sample cost to rise substantially. Skip to Section 4.2 for lysis.**
+
 Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected from light.
 
 | **Reagent** | **Stock Concentration** | **Volume (mL)** | **Final 2× Concentration** |
@@ -64,11 +67,12 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 | SDS | 10% w/v | 5 mL | 1% |
 | *Total* | *2×* | *50 mL* |  |
 
-**Note:** When mixed 1:1 with ~2.5 mL water (final volume ~5 mL in 5 mL tube), final concentrations are:
-- Tris-HCl: 100 mM
-- EDTA: 10 mM
-- SDS: 0.5%
-- NaCl: 100 mM (plus additional from salting-out step)
+> [!TIP]
+> When mixed 1:1 with ~2.5 mL water (final volume ~5 mL in 5 mL tube), final concentrations are:
+>- Tris-HCl: 100 mM
+>- EDTA: 10 mM
+>- SDS: 0.5%
+>- NaCl: 100 mM (plus additional from salting-out step)
 
 **Storage:** Room temperature, protected from light. If precipitates form, warm to 37°C with gentle mixing until dissolved. Discard if buffer is >6 months old or precipitates don't fully dissolve.
 
@@ -99,7 +103,8 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ---
 
-> ⚠️ **Important:** Perform all steps in a designated pre-PCR clean area when possible.
+> [!IMPORTANT]
+> Perform all steps in a designated pre-PCR clean area when possible.
 
 > ⚠️ **Before starting:** Thaw Proteinase K on ice. Ensure heat block/incubator is at 55°C.
 
