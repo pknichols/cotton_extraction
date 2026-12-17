@@ -54,7 +54,7 @@ Before starting, complete the following checklist:
 ### 3.2 Storage/Lysis Buffer (2× Concentrated)
 
 > [!IMPORTANT]
-> **The custom storage/lysis buffer is a relatively inexpensive alternative to commercial kit lysis buffers, however, kit lysis buffers (e.g., Qiagen ATL Buffer or similar) can be used instead to fully submerge cotton membranes (although this will cause the per-sample cost to rise substantially. Skip to Section 4.2 for lysis.**
+> **The custom storage/lysis buffer is a relatively inexpensive alternative to commercial kit lysis buffers, however, kit lysis buffers (e.g., Qiagen ATL Buffer or similar) can be used instead to fully submerge cotton membranes, although this will cause the per-sample cost to rise substantially. Skip to Section 4.2 for lysis.**
 
 Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected from light.
 
@@ -103,10 +103,12 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ---
 
-> [!IMPORTANT]
+> [!CAUTION]
 > Perform all steps in a designated pre-PCR clean area when possible.
 
-> ⚠️ **Before starting:** Thaw Proteinase K on ice. Ensure heat block/incubator is at 55°C.
+
+> [!IMPORTANT]
+>  **Before starting:** Thaw Proteinase K on ice. Ensure heat block/incubator is at 55°C.
 
 ### 4.2 Lysis & Digestion (Day 1)
 
@@ -119,7 +121,8 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ### 4.3 Salting-Out (Day 2)
 
-> ⚠️ **Before starting:** Prepare clean, labeled 15 mL tubes (one per sample) and 5 mL tubes (one per sample). Pre-cool centrifuge to 4°C.
+> [!IMPORTANT]
+> **Before starting:** Prepare clean, labeled 15 mL tubes (one per sample) and 5 mL tubes (one per sample). Pre-cool centrifuge to 4°C.
 
 1. **Vortex:** Briefly vortex the sample tube after overnight digestion.
 2. **Transfer:** Transfer up to 4 mL to new, labeled 5 mL conical tubes.
@@ -135,7 +138,8 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ### 4.4 Ethanol Precipitation (Day 2)
 
-> ⚠️ **Before starting:** Cool 100% ethanol to -20°C. 
+> [!IMPORTANT]
+> **Before starting:** Cool 100% ethanol to -20°C. 
 
 1. **Add ethanol:** Add **2.5 volumes of ice-cold 100% ethanol** to the 15 mL tube.
    - Example: If you transferred 4 mL, add 10 mL ethanol.
@@ -147,7 +151,8 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ### 4.5 Pellet Recovery (Day 3)
 
-> ⚠️ **Before starting:** Pre-cool centrifuge to 4°C. Cool 70% ethanol to -20°C. Heat block to 55°C with extraction kit lysis buffer (TL Buffer or equivalent).
+> [!IMPORTANT]
+> **Before starting:** Pre-cool centrifuge to 4°C. Cool 70% ethanol to -20°C. Heat block to 55°C with extraction kit lysis buffer (TL Buffer or equivalent).
 
 1. **Centrifuge:** Spin at **6,000 xg** for **30 minutes** at 4°C.
 2. **Remove supernatant:** Carefully decant or pipette off the ethanol supernatant, without disturbing the pellet.
@@ -171,7 +176,8 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ### 4.7 Column Cleanup (Day 3)
 
-> ⚠️ **Before starting:** Set heat block to 70°C and warm Elution Buffer.
+> [!IMPORTANT]
+> **Before starting:** Set heat block to 70°C and warm Elution Buffer.
 
 Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent):
 
