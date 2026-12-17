@@ -131,8 +131,9 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 4. **Mix:** Cap tightly and vortex briefly (5 seconds).
 5. **Centrifuge:** Spin at **6,000 xg** for **15 minutes** at room temperature.
 6. **Transfer supernatant:** Carefully pipette the supernatant into a new, labeled **15 mL tube**.
-   - **CRITICAL:** Leave behind the last 100-500 µL to avoid the protein/SDS pellet.
-   - Expected volume: ~4-5 mL
+
+> [!WARNING]
+> Leave behind the last 100-500 µL to avoid the protein/SDS pellet. Expected final volume: ~4-5 mL
 
 ---
 
@@ -162,7 +163,9 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 5. **Remove supernatant:** Carefully pipette off the 70% ethanol.
 6. **Repeat wash:** Repeat the **70% ethanol** wash a second time.
 7. **Air dry:** Leave the tube open at room temperature for **5-10 minutes**.
-   - **CRITICAL:** Do not over-dry. If the pellet turns completely clear and cracks, it becomes difficult to resuspend. A slight glistening at the bottom is fine.
+
+> [!WARNING]
+> Do not over-dry. If the pellet turns completely clear and cracks, it becomes difficult to resuspend. A slight glistening at the bottom is fine.
 
 ---
 
@@ -195,7 +198,9 @@ Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent):
    - Add **50 µL of Elution Buffer** (heated to 70°C) directly to the center of the membrane.
    - Let sit for 2 minutes.
    - Centrifuge at maximum speed for 1 minute.
-10. **Optional double elution:** Repeat step 9 with a second 50 µL elution for increased yield.
+
+> [!TIP]
+> **Optional double elution:** Repeat step 9 with a second 50 µL elution for increased yield.
 
 ---
 
