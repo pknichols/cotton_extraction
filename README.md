@@ -1,6 +1,6 @@
 # Laboratory Protocol: eDNA Preservation & Extraction from Water Samples on Cotton Membranes
 
-**Version:** 1.0  
+**Version:** 1.1 
 **Author:** Dr. Patrick Nichols  
 **Last Modified:** 2026/11
 
@@ -27,6 +27,7 @@ Before starting, complete the following checklist:
 - [ ] Personal Protective Equipment (PPE): Lab coat, gloves, and safety glasses
 - [ ] Reagents checked: Expiration dates and aliquots prepared
 - [ ] Centrifuge capable of cooling samples to 4°C (15 mL conical tubes)
+- [ ] Centrifuge capable of 13,000 x g (2 mL micro-centrifuge tubes)
 - [ ] Heat blocks/incubators capable of 55°C (15 mL conical tubes) and 70°C (2 mL micro-centrifuge tubes)
 - [ ] Sample tracking sheet ready for metadata and yields
 - [ ] Waste disposal containers available
@@ -85,7 +86,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 | NaCl | 5 M | Room temperature |
 | Ethanol | 96-100% | -20°C |
 | Ethanol | 70% | Room temperature or -20°C |
-| Spin Column Kit | OMEGA E.Z.N.A. or equivalent (e.g., Qiagen Blood and Tissue) | Room temperature |
+| Spin Column Kit | OMEGA E.Z.N.A. or equivalent (e.g., Qiagen Blood and Tissue) | Room temperature (Proteinase-K may require cold storage, see kit instructions) |
 
 ---
 
@@ -99,7 +100,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
    - Ensure the membrane is **fully submerged**. Be cautious that some buffer solution may spill out during this step!
    - If it floats, gently push down with a sterile pipette tip or forceps.
 4. **Mix:** Cap tightly and vortex briefly (5 seconds) or shake vigorously.
-5. **Store:** Keep at **room temperature)** for up to 2 weeks before extraction. If freezer is available, keep frozen at **< -20°C**.
+5. **Store:** Keep at **room temperature (out of direct light)** for up to 2 weeks before extraction. If freezer is available, keep frozen at **< -20°C**.
 6. **Record metadata:** Sample ID, date, site, coordinates, membrane deployment duration, etc.
 
 ---
@@ -115,7 +116,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 
 > [!IMPORTANT]
->  **Before starting:** Thaw Proteinase K on ice. Ensure heat block/incubator is at 55°C.
+>  **Before starting:** Thaw Proteinase K on ice if initially frozen. Ensure heat block/incubator is at 55°C.
 
 ### 4.2 Lysis & Digestion (Day 1)
 
@@ -132,7 +133,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 > **Before starting:** Prepare clean, labeled 15 mL tubes (one per sample) and 5 mL tubes (one per sample). Pre-cool centrifuge to 4°C. Cool 100% ethanol to -20°C.
 
 1. **Vortex:** Briefly vortex the sample tube after overnight digestion.
-2. **Transfer:** Using a P1000 pipette tip, transfer up to 4 mL (squeezing out as much as possible) to new, labeled 5 mL conical tubes. Archive the old sample membrane tube or discard.
+2. **Transfer:** Using a P1000 pipette, transfer up to 4 mL sample solution (squeezing out as much as possible from the cotton membrane) to new, labeled 5 mL conical tubes. Archive the old sample membrane tube or discard.
 3. **Add NaCl:** Add **1 mL of 5 M NaCl** to the new 5 mL tube.
    - Final NaCl concentration: ~1 M
 4. **Mix:** Cap tightly and vortex briefly (5 seconds).
@@ -140,7 +141,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 6. **Transfer supernatant:** Carefully pipette the supernatant into a new, labeled **15 mL tube**.
 
 > [!WARNING]
-> Leave behind the last 100 µL to avoid the pellet. Expected final volume: ~4-5 mL
+> Leave behind the last 100 µL to avoid the pellet (which may not be visible). Expected final volume: ~4-5 mL
 
 ---
 
@@ -167,12 +168,12 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 3. **Wash pellet:** Add **1 mL of 70% ethanol** to the tube.
    - Gently invert 2-3 times to wash. **Do NOT vortex**.
 4. **Centrifuge:** Spin at **6,000 xg** for **5 minutes** at 4°C.
-5. **Remove supernatant:** Carefully pipette off the 70% ethanol.
+5. **Remove supernatant:** Carefully pipette or decant off the 70% ethanol.
 6. **Repeat wash:** Repeat the **70% ethanol** wash a second time.
-7. **Air dry:** Leave the tube open at room temperature for **5-10 minutes**.
+7. **Air dry:** Decant off any remaining ethanol, being careful not to disturb the pellet. Leave the tube open at room temperature for **5-10 minutes**.
 
 > [!WARNING]
-> Do not over-dry. If the pellet turns completely clear and cracks, it becomes difficult to resuspend. A slight glistening at the bottom is fine.
+> Do not over-dry. A slight glistening at the bottom is fine.
 
 ---
 
@@ -188,10 +189,10 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 > Samples can now be stored in Buffer ATL for up to 6 months at ambient temperature without any reduction in DNA quality.
 ---
 
-### 4.7 Column Cleanup (Day 3)
+### 4.7 Silica Spin Column Cleanup (Day 3)
 
 > [!IMPORTANT]
-> **Before starting:** Set heat block to 70°C and warm Elution Buffer.
+> **Before starting:** Set heat block to 70°C and warm Elution Buffer aliquots.
 
 Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent reagents in parentheses):
 
