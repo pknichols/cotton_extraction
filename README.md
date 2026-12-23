@@ -25,8 +25,8 @@ Before starting, complete the following checklist:
 - [ ] Workstation prepared: Bench cleared, decontaminated with 10% bleach followed by 70% EtOH
 - [ ] Personal Protective Equipment (PPE): Lab coat, gloves, and safety glasses
 - [ ] Reagents checked: Expiration dates and aliquots prepared
-- [ ] Centrifuge pre-cooled to 4°C
-- [ ] Heat blocks pre-heated to 55°C and 70°C
+- [ ] Centrifuge capable of cooling samples to 4°C (15 mL conical tubes)
+- [ ] Heat blocks/incubators capable of 55°C (15 mL conical tubes) and 70°C (2 mL micro-centrifuge tubes)
 - [ ] Sample tracking sheet ready for metadata and yields
 - [ ] Waste disposal containers available
 - [ ] Negative extraction control tube prepared (empty tube processed alongside samples)
@@ -40,15 +40,15 @@ Before starting, complete the following checklist:
 | **Item** | **Specification** |
 | :--- | :--- |
 | Freezer | -20°C and -80°C storage |
-| Forceps | Sterile, single-use OR decontaminated with DNA-ExitusPlus |
+| Forceps | Sterile, single-use OR decontaminated (flame, 10% bleach, etc.) |
 | Micropipettes | P20, P200, P1000 with filter tips |
 | Centrifuge | Capable of 6,000 xg with 15 mL and 2 mL rotors |
 | Vortex mixer | Standard |
-| Heat blocks | 55°C and 70°C |
+| Heat blocks/incubator | 55°C and 70°C |
 | Nanodrop / Qubit | For quantification |
 | Microcentrifuge tubes | 1.5 mL or 2.0 mL |
 | Conical tubes | 50 mL, 15 mL, and 5 mL |
-| Spin columns | OMEGA E.Z.N.A. or equivalent silica column kit |
+| Spin columns | OMEGA E.Z.N.A. or equivalent silica column kit (e.g., Qiagen DNeasy Blood & Tissue, Machery-Nagel Nucleospin Tissue, Zymo Research Quick-DNA Miniprep, etc.) |
 | Pipette tips | Sterile, filter |
 
 ### 3.2 Storage/Lysis Buffer (2× Concentrated)
@@ -74,7 +74,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 >- SDS: 0.5%
 >- NaCl: 100 mM (plus additional from salting-out step)
 
-**Storage:** Room temperature, protected from light. If precipitates form, warm to 37°C with gentle mixing until dissolved. Discard if buffer is >6 months old or precipitates don't fully dissolve.
+**Storage:** Store 2x buffer solution at room temperature, protected from light. If precipitates form, warm to 37°C with gentle mixing until dissolved. Discard if buffer is >6 months old or precipitates don't fully dissolve.
 
 ### 3.3 Additional Reagents
 
@@ -84,7 +84,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 | NaCl | 5 M | Room temperature |
 | Ethanol | 96-100% | -20°C |
 | Ethanol | 70% | Room temperature or -20°C |
-| Spin Column Kit | OMEGA E.Z.N.A. or equivalent | Room temperature |
+| Spin Column Kit | OMEGA E.Z.N.A. or equivalent (e.g., Qiagen Blood and Tissue) | Room temperature |
 
 ---
 
@@ -92,10 +92,10 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 ### 4.1 Sample Preservation
 
-1. **Prepare 5 mL or 15 mL tubes (one per sample):** Add **2 - 2.5 mL of 2× Storage/Lysis Buffer** to each labeled 5 mL tube.
+1. **Prepare 5 mL or 15 mL tubes (one per sample):** Add **2 - 2.5 mL of 2× Storage/Lysis Buffer** to each labeled 5 mL or 15 mL tube.
    - Use smaller volume if sub-sampling cotton membrane (i.e., cutting in half). Buffer and sample should be mixed at approx. 1:1 ratio.
 3. **Add sample:** Place the cotton membrane (with ~2 - 2.5 mL retained water) into the tube.
-   - Ensure the membrane is **fully submerged**.
+   - Ensure the membrane is **fully submerged**. Be cautious that some buffer solution may spill out during this step!
    - If it floats, gently push down with a sterile pipette tip or forceps.
 4. **Mix:** Cap tightly and vortex briefly (5 seconds) or shake vigorously.
 5. **Store:** Keep at **room temperature)** for up to 2 weeks before extraction. If freezer is available, keep frozen at **< -20°C**.
@@ -104,7 +104,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 ---
 
 > [!CAUTION]
-> Perform all steps in a designated pre-PCR clean area when possible.
+> Perform all steps in a designated pre-PCR clean area when possible. Decontaminate all surfaces, equipment, materials using a 10% bleach solution spray or equipment bath, UV sterilization, or flame-decontamination. Dry metal tools using a 70% ethanol spray to reduce corrosion. Use disposable nitrile gloves, changing frequently (i.e., between batches of samples from different sites). Wear designated laboratory PPE to reduce contamination from outside sources (e.g., clothing). Never touch cotton membranes directly.
 
 
 > [!IMPORTANT]
@@ -115,25 +115,25 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 1. **Add Proteinase K:** Add **100 µL Proteinase K (20 mg/mL)** directly to each sample tube.
 2. **Mix:** Vortex briefly (5-10 seconds) to mix thoroughly.
 3. **Incubate:** Place at **55°C overnight** (12-16 hours).
-   - If time is limited or using a fraction of the filter membrane, 2-3 hours with shaking (400 rpm) is sufficient.
+   - If time is limited or only processing a fraction of the filter membrane, 2-3 hours with shaking (400 rpm) is sufficient.
 
 ---
 
 ### 4.3 Salting-Out (Day 2)
 
 > [!IMPORTANT]
-> **Before starting:** Prepare clean, labeled 15 mL tubes (one per sample) and 5 mL tubes (one per sample). Pre-cool centrifuge to 4°C.
+> **Before starting:** Prepare clean, labeled 15 mL tubes (one per sample) and 5 mL tubes (one per sample). Pre-cool centrifuge to 4°C. Cool 100% ethanol to -20°C.
 
 1. **Vortex:** Briefly vortex the sample tube after overnight digestion.
-2. **Transfer:** Transfer up to 4 mL to new, labeled 5 mL conical tubes.
-3. **Add NaCl:** Add **1 mL of 5 M NaCl** to the 5 mL tube.
+2. **Transfer:** Using a P1000 pipette tip, transfer up to 4 mL (squeezing out as much as possible) to new, labeled 5 mL conical tubes. Archive the old sample membrane tube or discard.
+3. **Add NaCl:** Add **1 mL of 5 M NaCl** to the new 5 mL tube.
    - Final NaCl concentration: ~1 M
 4. **Mix:** Cap tightly and vortex briefly (5 seconds).
 5. **Centrifuge:** Spin at **6,000 xg** for **15 minutes** at room temperature.
 6. **Transfer supernatant:** Carefully pipette the supernatant into a new, labeled **15 mL tube**.
 
 > [!WARNING]
-> Leave behind the last 100-500 µL to avoid the protein/SDS pellet. Expected final volume: ~4-5 mL
+> Leave behind the last 100 µL to avoid the pellet. Expected final volume: ~4-5 mL
 
 ---
 
@@ -144,7 +144,7 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 
 1. **Add ethanol:** Add **2.5 volumes of ice-cold 100% ethanol** to the 15 mL tube.
    - Example: If you transferred 4 mL, add 10 mL ethanol.
-2. **Mix:** Cap and invert 10-15 times (or vortex briefly for 5 seconds).
+2. **Mix:** Cap and invert 10-15 times.
 3. **Incubate:** Place at **-20°C overnight**.
    - If time is limited, 2-3 hours may be sufficient.
 
@@ -170,11 +170,15 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 ---
 
 ### 4.6 Resuspension (Day 3)
+> [!TIP]
+> Equivalent silica spin column kit buffers are given in parentheses.
 
-1. **Add buffer:** Add **200 µL of TL Buffer** (or equivalent kit lysis buffer) directly to the pellet.
+1. **Add buffer:** Add **200 µL of TL Buffer** (Qiagen Buffer ATL, M-N Buffer T1, Zymo Solid Tissue Buffer) directly to the pellet.
 2. **Resuspend:** Pipette up and down 10-15 times to dissolve the pellet.
 3. **Heat if needed:** If the pellet doesn't dissolve, incubate at **55°C for 5-10 minutes** with occasional pipetting to mix.
 
+> [!TIP]
+> Samples can now be stored in Buffer ATL for up to 6 months at ambient temperature without any reduction in DNA quality.
 ---
 
 ### 4.7 Column Cleanup (Day 3)
@@ -182,20 +186,20 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 > [!IMPORTANT]
 > **Before starting:** Set heat block to 70°C and warm Elution Buffer.
 
-Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent):
+Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent reagents in parentheses):
 
-1. **Add ethanol:** Add **200 µL of ice-cold 100% ethanol** to the resuspended sample.
+1. **Add chaotropic lysis buffer:** Add **200 µL BL Buffer** (Qiagen Buffer AL, M-N Buffer B3, Zymo Genomic Lysis Buffer) to the resuspended sample.
 2. **Mix:** Vortex thoroughly (10 seconds).
 3. **Load column:** Transfer entire mixture to a labeled spin column in a collection tube.
    - If volume exceeds column capacity, load in multiple aliquots, centrifuging between each.
 4. **Centrifuge:** Spin at **6,000 xg** for **1 minute**. Discard flow-through.
-5. **Wash 1 (HBC Buffer):** Add **500 µL HBC Buffer**. Centrifuge at 6,000 xg for 30 seconds. Discard flow-through.
-6. **Wash 2 (Wash Buffer):** Add **700 µL Wash Buffer**. Centrifuge at 6,000 xg for 30 seconds. Discard flow-through.
-7. **Repeat Wash 2:** Add another **700 µL Wash Buffer**. Centrifuge at 6,000 xg for 30 seconds. Discard flow-through.
+5. **Wash 1:** Add **500 µL HBC Buffer** (Qiagen Buffer AW1, M-N Wash Buffer BW, Zymo Pre-Wash Buffer). Centrifuge at 6,000 xg for 30 seconds. Discard flow-through.
+6. **Wash 2:** Add **700 µL Wash Buffer**. Centrifuge at 6,000 xg for 30 seconds. Discard flow-through.
+7. **Repeat Wash 2:** Add another **700 µL Wash Buffer** (Qiagen Buffer AW2, M-N Wash Buffer B5, Zymo g-DNA Wash Buffer). Centrifuge at 6,000 xg for 30 seconds. Discard flow-through.
 8. **Dry column:** Centrifuge at **maximum speed** for **4 minutes** to remove residual ethanol.
    - **CRITICAL:** This ensures no ethanol contaminates the final eluate.
 9. **Elute:** Place column in a new, labeled **1.5 mL microcentrifuge tube**.
-   - Add **50 µL of Elution Buffer** (heated to 70°C) directly to the center of the membrane.
+   - Add **50 µL of Elution Buffer** (Qiagen Buffer AE, M-N Elution Buffer BE, Zymo DNA Elution Buffer) heated to 70°C directly to the center of the membrane.
    - Let sit for 2 minutes.
    - Centrifuge at maximum speed for 1 minute.
 
@@ -235,7 +239,7 @@ Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent):
 | Low A260/230 | Salt/ethanol contamination | Add extra 70% ethanol wash. Dry column longer (5 min). |
 | Column clogged | High particulate organic matter | Add inhibitor removal step (e.g., Zymo OneStep). Subsample membrane to reduce particulate matter and potential inhibitors. |
 | Negative control positive | Contamination | Review decontamination procedures. Replace reagents. Use fresh tips. |
-| PCR inhibition | Co-purified humic acids | Dilute eluate 1:10. Add inhibitor removal step (e.g., Zymo OneStep). Switch to inhibitor-specific column kit (e.g., Qiagen PowerSoil)|
+| PCR inhibition | Co-purified humic acids | Dilute eluate 1:10. Add inhibitor removal step (e.g., Zymo OneStep PCR Inhibitor Removal). Switch to inhibitor-specific column kit (e.g., Qiagen PowerSoil)|
 | PCR inhibition | Co-precipitated SDS | Avoid bottom liquid/pellet after 5M NaCl salting out. Ensure two 70% ethanol wash steps of pellet. Reduce initial buffer volume and subsample membrane. |
 
 ---
