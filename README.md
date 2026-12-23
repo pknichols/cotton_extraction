@@ -11,6 +11,7 @@
 This protocol describes a **simple, efficient, and cost-effective** method for preserving and extracting environmental DNA (eDNA) from **cotton membrane filters** collected from **aquatic environments**.
 
 - **Sample Type:** ~50 mm cotton membrane with ~2 mL retained water
+- **Sample Storage:** Ideally frozen, but samples in custom storage/lysis buffer can be stored at room temperature for up to 2 weeks.
 - **Extraction Method:** Salting out, ethanol precipitation, silica spin columns
 - **Expected Yield:** 10–50 ng/µL (Qubit-confirmed)
 - **Total Time:** ~24 hours
