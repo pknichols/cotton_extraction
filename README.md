@@ -105,7 +105,13 @@ Prepare in a 50 mL falcon tube. Store at room temperature (15-25°C), protected 
 ---
 
 > [!CAUTION]
-> Perform all steps in a designated pre-PCR clean area when possible. Decontaminate all surfaces, equipment, materials using a 10% bleach solution spray or equipment bath, UV sterilization, or flame-decontamination. Dry metal tools using a 70% ethanol spray to reduce corrosion. Use disposable nitrile gloves, changing frequently (i.e., between batches of samples from different sites). Wear designated laboratory PPE to reduce contamination from outside sources (e.g., clothing). Never touch cotton membranes directly.
+>- Perform all steps in a designated pre-PCR clean area when possible.
+>- Decontaminate all surfaces, equipment, materials using a 10% bleach solution spray or equipment bath, UV sterilization, or flame-decontamination.
+>- Dry metal tools using a 70% ethanol spray to reduce corrosion.
+>- Use disposable nitrile gloves, changing frequently (i.e., between batches of samples from different sites).
+>- Wear designated laboratory PPE to reduce contamination from outside sources (e.g., clothing).
+>- Never touch cotton membranes directly.
+>- Process a blank cotton pad as a negative control to monitor extraction protocol contamination (one or more per batch).
 
 
 > [!IMPORTANT]
