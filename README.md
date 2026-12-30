@@ -4,6 +4,9 @@
 **Author:** Dr. Patrick Nichols  
 **Last Modified:** 2026/11
 
+Patrick Nichols . eDNA Extraction from Water Samples on Cotton Membranes. protocols.io
+https://dx.doi.org/10.17504/protocols.io.xygxmkrkwl8j/v1
+
 ---
 
 ## 1.0 Purpose and Scope
@@ -278,7 +281,6 @@ Proceed with the OMEGA E.Z.N.A. column extraction protocol (or equivalent reagen
 
 ---
 
-**For internal use only.**  
 **Biodiversity Genomics Group**  
 Ecology and Genetics Research Unit  
 University of Oulu, Finland  
