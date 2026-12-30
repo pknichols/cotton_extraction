@@ -1,11 +1,17 @@
 # Laboratory Protocol: eDNA Preservation & Extraction from Water Samples on Cotton Membranes
 
 **Version:** 1.1 
-**Author:** Dr. Patrick Nichols  
+
+**Author:** Nichols, PK
+
 **Last Modified:** 2026/11
 
-Patrick Nichols . eDNA Extraction from Water Samples on Cotton Membranes. protocols.io
+
+**Protocols.io:**
+Patrick Nichols. eDNA Extraction from Water Samples on Cotton Membranes. protocols.io
 https://dx.doi.org/10.17504/protocols.io.xygxmkrkwl8j/v1
+
+<img width="200" height="200" alt="thumbnail-w200xh200" src="https://github.com/user-attachments/assets/2d94b752-4e2a-4436-8b45-42d5aff5ee6d" />
 
 ---
 
