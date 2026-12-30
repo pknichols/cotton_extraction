@@ -8,7 +8,7 @@
 
 
 **Protocols.io:**
-Patrick Nichols. eDNA Extraction from Water Samples on Cotton Membranes. protocols.io
+Patrick Nichols. eDNA Extraction from Cotton Membranes. protocols.io
 https://dx.doi.org/10.17504/protocols.io.xygxmkrkwl8j/v1
 
 <img width="200" height="200" alt="thumbnail-w200xh200" src="https://github.com/user-attachments/assets/2d94b752-4e2a-4436-8b45-42d5aff5ee6d" />
@@ -292,7 +292,7 @@ Ecology and Genetics Research Unit
 University of Oulu, Finland  
 https://biodiversitygenomics.org/
 
-Patrick Nichols. eDNA Extraction from Water Samples on Cotton Membranes. protocols.io
+Patrick Nichols. eDNA Extraction from Cotton Membranes. protocols.io
 https://dx.doi.org/10.17504/protocols.io.xygxmkrkwl8j/v1
 Please also cite the associated manuscript.
 
