@@ -292,4 +292,8 @@ Ecology and Genetics Research Unit
 University of Oulu, Finland  
 https://biodiversitygenomics.org/
 
+Patrick Nichols. eDNA Extraction from Water Samples on Cotton Membranes. protocols.io
+https://dx.doi.org/10.17504/protocols.io.xygxmkrkwl8j/v1
+Please also cite the associated manuscript.
+
 ---
