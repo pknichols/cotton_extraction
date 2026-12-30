@@ -1,4 +1,4 @@
-# Laboratory Protocol: eDNA Preservation & Extraction from Water Samples on Cotton Membranes
+# Laboratory Protocol: eDNA Preservation & Extraction from Cotton Membranes
 
 **Version:** 1.1 
 
